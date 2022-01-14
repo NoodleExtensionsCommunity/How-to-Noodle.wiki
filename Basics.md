@@ -28,7 +28,7 @@ Don't confuse this time with the `_time` value though. The time I described is u
 
 `_dissolve`, `_dissolveArrow`, `_interactable` : [value, **t**]
 
-`_position`, `_definitePosition`, `_rotation`, `_localRotation`, `_scale` : [x, y, z **t**]
+`_position`, `_definitePosition`, `_rotation`, `_localRotation`, `_scale` : [x, y, z, **t**]
 
 `_color` : [R, G, B, A, **t**]
 
