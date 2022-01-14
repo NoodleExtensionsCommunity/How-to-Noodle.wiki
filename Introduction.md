@@ -15,7 +15,7 @@ Here is how you set up for your first noodle map:
 
 3. Download my template which can be found in [releases](https://github.com/StormPacer/How-to-Noodle/releases).
 
-4. Put the template in your map folder and open the folder in vs code.
+4. Put the template in your map folder. In visual studio code on the top left press "file" --> "open folder" and navigate to your map's folder.
 
 5. Done! We can now start editing the script.
 
