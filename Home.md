@@ -28,4 +28,4 @@ If you want to contribute to the tutorial, you can message me on discord (StormP
 If you find any issues within the tutorial let me know as soon as possible by opening an issue on github!
 
 # All done
-Well you've come to the end of the little introduction. I invite you to come look over [here](https://github.com/StormPacer/How-to-Noodle/tree/main/basics) to start with making the scripts, have fun!
+Well you've come to the end of the little introduction. I invite you to come look over to the next page to start with making the scripts.
