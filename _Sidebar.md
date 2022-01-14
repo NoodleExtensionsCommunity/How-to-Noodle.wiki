@@ -4,3 +4,4 @@ Table of Contents
 - [[First Time Setup]]
 - [[Basics]]
 - [[Functions]]
+- [[Environments]]
