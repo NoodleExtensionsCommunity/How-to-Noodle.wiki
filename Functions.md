@@ -102,4 +102,4 @@ Not going to tell you what to do here though, noodle was made to be explored and
 
 #
 
-There is an optional part to this guide, if you want to learn how to incorporate chroma you can look at [this page]().
+There is an optional part to this guide, if you want to learn how to incorporate chroma you can look at [this page](https://github.com/StormPacer/How-to-Noodle/wiki/Environments).
