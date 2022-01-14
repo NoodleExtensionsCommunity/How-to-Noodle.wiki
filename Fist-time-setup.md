@@ -3,7 +3,7 @@ You will need two difficulty files, one for the original map and one for the noo
 
 When you have both of the difficulties set up, there are two sections in the script called `INPUT` and `OUTPUT`. In INPUT, write the original difficulty file name into the apostrophes, eg. `ExpertStandard.dat`. And in OUTPUT write the difficulty file name for the noodle difficulty, eg. `ExpertPlusStandard.dat`.
 
-# Frequently asked questions
+# FAQ
 
 1. Q: Why should I not open the noodle difficulty in MMA2?
 
