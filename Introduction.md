@@ -28,4 +28,4 @@ If you want to contribute to the tutorial, you can message me on discord (StormP
 If you find any issues within the tutorial let me know as soon as possible by opening an issue on github!
 
 # All done
-Well you've come to the end of the little introduction. I invite you to come look over to at [next page](https://github.com/StormPacer/How-to-Noodle/wiki/First-Time-Setup) to start with making the scripts.
+Well you've come to the end of the little introduction. I invite you to come and look over at the [next page](https://github.com/StormPacer/How-to-Noodle/wiki/First-Time-Setup) to start with making the scripts.
