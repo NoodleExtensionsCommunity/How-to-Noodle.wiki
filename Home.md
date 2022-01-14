@@ -1,1 +1,5 @@
-Welcome to the How-to-Noodle wiki!
+Hi, and welcome to the how-to-noodle wiki!
+
+This will be a place where you can learn how to use the `template.js` script that this repository provides.
+
+So why not start with this [part](https://github.com/StormPacer/How-to-Noodle/wiki/Introduction).
