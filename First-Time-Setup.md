@@ -23,4 +23,4 @@ When you have both of the difficulties set up, there are two sections in the scr
 
 #
 
-You can now continue with the the next page of this guide, have fun!
+You can now continue with the the [next page](https://github.com/StormPacer/How-to-Noodle/wiki/Basics) of this guide, have fun!
