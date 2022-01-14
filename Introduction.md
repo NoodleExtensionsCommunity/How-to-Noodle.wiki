@@ -22,6 +22,18 @@ Here is how you set up for your first noodle map:
 # Script
 The script is a forked project from Reaxt's script. I basically made it more user friendly with comments describing what everything does and added some functions you might find useful. 
 
+**TO RUN THE SCRIPT DO THE FOLLOWING**
+
+1. Open the terminal (top left "Terminal" --> "New Terminal")
+
+2. Make sure it's set to the map's location.
+
+![](https://github.com/StormPacer/How-to-Noodle/blob/main/Images/terminal.png)
+
+If it isn't, write the following in the terminal: `cd "D:\Steam\steamapps\common\Beat Saber\Beat Saber_Data\CustomWIPLevels\Map folder name"` (ADJUST ACCORDINGLY!)
+
+3. Write `node [script name].js` to run it.
+
 # Contributing
 If you want to contribute to the tutorial, you can message me on discord (StormPacer#2871) or open up a pull request with your contributed files.
 
