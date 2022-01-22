@@ -111,4 +111,6 @@ I pretty much explained the gist of what this is, I'll just explain the effect.
 #
 What is happening in here is that every note that has the "pathDemo" track and is after the 15th beat, will start dissolved and undissolve until it's a bit before the player. We can tell that because time 0 is when the note spawns (the note will be fully invisible EXCEPT THE ARROW!) and it's fully visible by time 0.3, which is a bit before the player.
 
-I recommend you continue with learning about [functions](https://github.com/StormPacer/How-to-Noodle/wiki/Functions) now.
+#
+
+I recommend you check out [object creation](https://github.com/StormPacer/How-to-Noodle/wiki/Object-Creation) next!
