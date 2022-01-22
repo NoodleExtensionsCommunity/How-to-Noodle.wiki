@@ -114,3 +114,5 @@ What is happening in here is that every note that has the "pathDemo" track and i
 #
 
 I recommend you check out [object creation](https://github.com/StormPacer/How-to-Noodle/wiki/Object-Creation) next!
+
+You can also choose to learn about how to use the [node editor](https://github.com/StormPacer/How-to-Noodle/wiki/Node-editor) in chromapper.
