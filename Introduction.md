@@ -1,4 +1,7 @@
 This is the part where you would usually be greeted with a starting tutorial, but I don't want to start of with a tutorial right away, I want to tell you what you need to know before going into this.
+
+**ALL OF THE TOPICS CAN BE FOUND ON THE RIGHT IN THE TABLE OF CONTENTS!**
+
 # Experience
 For this you generally don't need any previous coding experience, it is however welcome as for making more advanced noodle maps, knowing how to code will increase your workflow significantly and open up more opportunities to include mind bending effects.
 
