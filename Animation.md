@@ -4,6 +4,8 @@ When we are animating one object we use something called `_animation`. Animation
 
 While I did say not to use the node editor, this is a case where using it will be a lot better than writing some code to affect only 1 block. If you still haven't looked at how to use it, read that [here](https://github.com/StormPacer/How-to-Noodle/wiki/Node-editor).
 
+**ALL ANIMATION PROPERTIES CAN BE FOUND [HERE](https://github.com/Aeroluna/Heck/wiki/AnimationProperties)!**
+
 # Examples of animation
 
 ### Node editor
