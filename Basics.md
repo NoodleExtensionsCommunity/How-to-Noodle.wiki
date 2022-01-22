@@ -113,6 +113,10 @@ What is happening in here is that every note that has the "pathDemo" track and i
 
 #
 
-I recommend you check out [object creation](https://github.com/StormPacer/How-to-Noodle/wiki/Object-Creation) next!
+### You can now continue this guide with one of three topics
 
-You can also choose to learn about how to use the [node editor](https://github.com/StormPacer/How-to-Noodle/wiki/Node-editor) in chromapper.
+You can check out [object creation](https://github.com/StormPacer/How-to-Noodle/wiki/Object-Creation) where you will learn how to make art maps using a script.
+
+You can choose [functions](https://github.com/StormPacer/How-to-Noodle/wiki/Functions) too if you want to learn how to make objects do an animation over their lifetime with an easy method.
+
+You can also choose to learn about how to use the [node editor](https://github.com/StormPacer/How-to-Noodle/wiki/Node-editor) in chromapper if you don't think scripting is for you.
