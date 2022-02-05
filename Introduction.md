@@ -3,11 +3,11 @@ This is the part where you would usually be greeted with a starting tutorial, bu
 **ALL OF THE TOPICS CAN BE FOUND ON THE RIGHT IN THE TABLE OF CONTENTS!**
 
 # Experience
-**BASIC MAPPING PRACTICES NECESSARY!**
+### BASIC MAPPING PRACTICES NECESSARY!
 If you haven't mapped before it's highly recommend that you get some experience under your belt before trying noodle maps!
 I would suggest taking a look at [BSMG's mapping guide](https://bsmg.wiki/mapping/) for a quick introduction to mapping.
 
-For this you generally don't need any previous coding experience, it is however welcome as for making more advanced noodle maps, knowing how to code will increase your workflow significantly and open up more opportunities to include mind bending effects.
+For this guide you generally don't need any previous coding experience, it is however welcome as for making more advanced noodle maps, knowing how to code will increase your workflow significantly and open up more opportunities to include mind bending effects.
 
 So, what language are we using for this tutorial? We will be using JavaScript. If you have never worked with it, don't worry! This will be beginner friendly and I will explain everything that you need to know.
 
