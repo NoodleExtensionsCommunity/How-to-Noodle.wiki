@@ -3,18 +3,20 @@ This is the part where you would usually be greeted with a starting tutorial, bu
 **ALL OF THE TOPICS CAN BE FOUND ON THE RIGHT IN THE TABLE OF CONTENTS!**
 
 # Experience
+**BASIC MAPPING PRACTICES NECESSARY!**
+If you haven't mapped before it's highly recommend that you get some experience under your belt before trying noodle maps!
+I would suggest taking a look at [BSMG's mapping guide](https://bsmg.wiki/mapping/) for a quick introduction to mapping.
+
 For this you generally don't need any previous coding experience, it is however welcome as for making more advanced noodle maps, knowing how to code will increase your workflow significantly and open up more opportunities to include mind bending effects.
 
-**BASIC MAPPING PRACTICES NECESSARY!**
-
-So, what language are we using for this tutorial? We will be using javascript. If you have never worked with it, don't worry! This will be beginner friendly and I will explain everything that you need to know.
+So, what language are we using for this tutorial? We will be using JavaScript. If you have never worked with it, don't worry! This will be beginner friendly and I will explain everything that you need to know.
 
 # Setup
 Here is how you set up for your first noodle map:
 
 1. Install any IDE you want, for beginners I recommend using [Visual Studio Code](https://code.visualstudio.com/download).
 
-2. Set up nodejs, a tutorial for setting it up in vscode can be found [here](https://code.visualstudio.com/docs/nodejs/nodejs-tutorial).
+2. Set up NodeJS, a tutorial for setting it up in VS Code can be found [here](https://code.visualstudio.com/docs/nodejs/nodejs-tutorial).
 
 3. Download my template which can be found in [releases](https://github.com/StormPacer/How-to-Noodle/releases).
 
@@ -31,16 +33,16 @@ The script is a forked project from Reaxt's script. I basically made it more use
 
 2. Make sure it's set to the map's location.
 
-![](https://github.com/StormPacer/How-to-Noodle/blob/main/Images/terminal.png)
+![Terminal Map Path](https://github.com/StormPacer/How-to-Noodle/blob/main/Images/terminal.png)
 
 If it isn't, write the following in the terminal: `cd "D:\Steam\steamapps\common\Beat Saber\Beat Saber_Data\CustomWIPLevels\Map folder name"` (ADJUST ACCORDINGLY!)
 
 3. Write `node [script name].js` to run it.
 
 # Contributing
-If you want to contribute to the tutorial, you can message me on discord (StormPacer#2871) or open up a pull request with your contributed files.
+If you want to contribute to the tutorial, you can message me on Discord ([StormPacer#2871](https://discordapp.com/users/482507481663275009)) or open up a pull request with your contributed files.
 
-If you find any issues within the tutorial let me know as soon as possible by opening an issue on github!
+If you find any issues within the tutorial let me know as soon as possible by opening an issue on GitHub!
 
 # All done
 Well you've come to the end of the little introduction. I invite you to come and look over at the [next page](https://github.com/StormPacer/How-to-Noodle/wiki/First-Time-Setup) to start with making the scripts.
