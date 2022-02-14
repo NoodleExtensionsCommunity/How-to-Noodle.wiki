@@ -1,7 +1,7 @@
 Welcome to the first part of the tutorial. Here I'll teach you how to use noodle events with the javascript template. But before move to that, you need to know what a `track` is.
 
 # Tracks
-Noodle tracks contain anything from Notes, Walls and even Environment objects. They are basically the core of Noodle Extensions. There are functions incorporated into my template called `GiveNotesTrack` and `GiveWallsTrack`, let's learn how to use them!
+Noodle tracks aren't physical objects the player or anything for that matter can interact with. They are just a property of an object (like _cutDirection on notes). When we put a track on an object, we can animate that track with anything from [this list](https://github.com/Aeroluna/Heck/wiki/AnimationProperties) (**Except for things exclusive to chroma and/or AssignPathAnimation**). The track animation will affect every object that has that exact track. There are functions incorporated into my template called `GiveNotesTrack` and `GiveWallsTrack`, let's learn how to use them!
 
 ```js
 GivesNotesTrack("demoTrack", 20, 30)
@@ -9,9 +9,9 @@ GivesNotesTrack("demoTrack", 20, 30)
 
 This is an example of it, let's look at the parts. 
 
-First off we need to call the function by writing it's name in the script, that is the part before the bracket.
+First off we need to call the function by writing it's name in the script, that is the part before the brackets.
 
-We then tell the function what the track from our notes should be called, we just called it demoTrack here. **YOU NEED THE APOSTROPHES!**
+We then tell the function what the track from our notes should be called, we just called it demoTrack here. **YOU NEED THE QUOTES!**
 
 And the last two numbers tell the script we want all the notes between beat 20 and 30 to be affect by this.
 
@@ -120,3 +120,5 @@ You can check out [object creation](https://github.com/StormPacer/How-to-Noodle/
 You can choose [functions](https://github.com/StormPacer/How-to-Noodle/wiki/Functions) too if you want to learn how to make objects do an animation over their lifetime with an easy method.
 
 You can also choose to learn about how to use the [node editor](https://github.com/StormPacer/How-to-Noodle/wiki/Node-editor) in chromapper if you don't think scripting is for you.
+
+Or lastly, if you want to, you can check out the [environments](https://github.com/StormPacer/How-to-Noodle/wiki/Environments) if you want to incorporate chroma with the script.
