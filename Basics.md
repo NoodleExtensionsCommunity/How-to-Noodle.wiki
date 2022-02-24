@@ -4,7 +4,7 @@ Welcome to the first part of the tutorial. Here I'll teach you how to use noodle
 Noodle tracks aren't physical objects the player or anything for that matter can interact with. They are just a property of an object (like _cutDirection on notes). When we put a track on an object, we can animate that track with anything from [this list](https://github.com/Aeroluna/Heck/wiki/AnimationProperties) (**Except for things exclusive to chroma and/or AssignPathAnimation**). The track animation will affect every object that has that exact track. There are functions incorporated into my template called `GiveNotesTrack` and `GiveWallsTrack`, let's learn how to use them!
 
 ```js
-GivesNotesTrack("demoTrack", 20, 30)
+GiveNotesTrack("demoTrack", 20, 30)
 ```
 
 This is an example of it, let's look at the parts. 
