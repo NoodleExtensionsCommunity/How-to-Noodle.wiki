@@ -84,7 +84,7 @@ Did you ever see those cool effects with multiple arrows around the note combini
 function Duplicate(Start, End) {
   filterednotes = _notes.filter(n => n._time >= Start && n._time < End);
   filterednotes.forEach(note => {
-      for (let i = 1; i < x; i++) { // This will make x amount of blocks around your targeted blocks
+      for (let i = 0; i < x; i++) { // This will make x amount of blocks around your targeted blocks
         let dupe = JSON.parse(JSON.stringify(note));
           dupe._customData.fake = true;
           // Put customData in here, sample one above
