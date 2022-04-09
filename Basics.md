@@ -40,7 +40,7 @@ Let's start with explaining what AnimateTrack even is. AnimateTrack basically te
 Let's look at an example of it:
 
 ```js
-_customEvents.push({
+customEvents.push({
     _time: 20,
     _type: "AnimateTrack",
     _data: {
@@ -52,7 +52,7 @@ _customEvents.push({
 ```
 I'll try to explain this part by part as best as I can.
 #
-`_customEvents.push( {  } )` is used by the script to say you want this text written under _customEvents in the main difficulty file (using `fs` for node.js).
+`customEvents.push( {  } )` is used by the script to say you want this text written under _customEvents in the main difficulty file (using `fs` for node.js).
 
 `_time` is what tells it when the event will happen (in beats!)
 
@@ -76,7 +76,7 @@ This one is pretty straightforward. AssignPlayerToTrack tells the mod you want t
 Let's look at an example of it.
 
 ```js
-_customEvents.push({
+customEvents.push({
     _time: 35,
     _type: "AssignPlayerToTrack",
     _data: {
@@ -97,7 +97,7 @@ AssignPathAnimation tells the mod you want all the objects on this track to do a
 Let's look at an example of it.
 
 ```js
-_customEvents.push({
+customEvents.push({
     _time: 15,
     _type: "AssignPathAnimation",
     _dat: {
