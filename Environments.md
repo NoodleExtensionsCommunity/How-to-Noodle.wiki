@@ -5,13 +5,13 @@ I will be very brief on this part as I am not the most comfortable with it and i
 # How to
 If you have my script you can just write the following
 ```js
-_environment.push()
+environment.push()
 ```
 And we can start working now.
 
 This will act the same as editing JSON so there shouldn't be any problems understanding it, let's look at an example:
 ```js
-_environment.push(
+environment.push(
     {
         "_id" : "DragonsEnvironment.[0]Environment.[15]BigSmokePS",
         "_lookupMethod" : "Exact",
