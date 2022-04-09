@@ -10,7 +10,7 @@ Let's look at our first function:
 
 ```js
 function Rotate(Start, End) {
-    filterednotes = _notes.filter(n => n._time >= Start && n._time < End);
+    filterednotes = notes.filter(n => n._time >= Start && n._time < End);
     filterednotes.forEach(note => {
       note._customData._animation = {}
       note._customData._animation._localRotation = [[Random(0, 180), Random(0, 180), Random(0, 180), 0], [0, 0, 0, 0.5, "easeInOutExpo"]];
@@ -43,7 +43,7 @@ Let's say we want to have our notes start at the left side at the coordinate [-5
 
 ```js
 function LeftIn(Start, End) {
-  filterednotes = _notes.filter(n => n._time >= Start && n._time < End);
+  filterednotes = notes.filter(n => n._time >= Start && n._time < End);
   filterednotes.forEach(note => {
     note._customData._animation = {}
     note._customData._animation._position = [[-50, 0, 0, 0], [0, 0, 0, 0.3, "easeInOutExpo"]];
@@ -62,7 +62,7 @@ Now we can get real creative with the effects.
 
 ```js
 function Insert(Start, End) {
-  filterednotes = _notes.filter(n => n._time >= Start && n._time < End);
+  filterednotes = notes.filter(n => n._time >= Start && n._time < End);
   filterednotes.forEach(note => {
     note._customData._noteJumpStartBeatOffset = 2;
     note._customData._animation = {}
@@ -82,7 +82,7 @@ Did you ever see those cool effects with multiple arrows around the note combini
 
 ```js
 function Duplicate(Start, End) {
-  filterednotes = _notes.filter(n => n._time >= Start && n._time < End);
+  filterednotes = notes.filter(n => n._time >= Start && n._time < End);
   filterednotes.forEach(note => {
       for (let i = 0; i < x; i++) { // This will make x amount of blocks around your targeted blocks
         let dupe = JSON.parse(JSON.stringify(note));
