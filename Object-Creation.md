@@ -9,7 +9,7 @@ First let's look at the structure of it:
 for (let i = 0; i <= z; i++) {
 	let x = Random(-25, 25)
 	let y = Random(-20, 30)
-	_obstacles.push(
+	walls.push(
 		{
 			"_time": (200 + (i / 30)),
 			"_lineIndex": 0,
@@ -35,12 +35,11 @@ for (let i = 0; i <= z; i++) {
 
 Let's explain the parts:
 
-* `for loop`: The for loop is in there to run the pushing part for obstacles `z` number of times. If you don't know how a for loop works, I suggest you read the [guide to for loops](https://www.w3schools.com/js/js_loop_for.asp).
+* `for loop`: The for loop is in there to run the pushing part for walls `z` number of times. If you don't know how a for loop works, I suggest you read the [guide to for loops](https://www.w3schools.com/js/js_loop_for.asp).
 
 * `let x/y`: Just defining variables for later use.
 
-
-* `_obstacles.push( { } )`: The part where it pushes/writes the JSON under it to _obstacles in the noodle difficulty file.
+* `walls.push( { } )`: The part where it pushes/writes the JSON under it to _obstacles in the noodle difficulty file.
 
 * `JSON`: The JSON part until _track is just creating the obstacle, to read more about customData for all objects go [here](https://github.com/Aeroluna/Heck/wiki/Objects).
 
@@ -54,7 +53,7 @@ Let's explain the parts:
 for (let i = 0; i < 500; i++) {
 	let x = Random(-20, 20)
 	let y = Random(0, 20)
-	_notes.push(
+	notes.push(
 		{
 			"_time" : (0 + i / 20),
 			"_lineIndex" : 1,
@@ -82,7 +81,7 @@ for (let i = 0; i < 500; i++) {
 
 ```js
 for (let i = 0; i < 500; i++) {
-	_notes.push(
+	notes.push(
 		{
 			"_time" : (20 + i / 20),
 			"_lineIndex" : 1,
