@@ -20,7 +20,7 @@ Now we want to actually select an object to start editing it's custom data. It s
 
 note: The custom data will not be there already, you have to add it!
 
-You can read about all the properties from objects [here](https://github.com/Aeroluna/Heck/wiki/Objects). You need to have all text in parentheses and values in arrays ([ ] <-- these things) for the JSON to work. Also be sure to separate each line with a comma!
+You can read about all the properties from objects [here](https://github.com/Aeroluna/Heck/wiki/Objects). You need to have all text in quotes and values in arrays ([ ] <-- these things) for the JSON to work. Also be sure to separate each line with a comma!
 
 Note: You will need to make a custom event manually before getting a lane for it in chromapper!
 
