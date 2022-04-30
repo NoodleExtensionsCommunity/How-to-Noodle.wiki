@@ -100,7 +100,7 @@ Let's look at an example of it.
 customEvents.push({
     _time: 15,
     _type: "AssignPathAnimation",
-    _dat: {
+    _data: {
         _track: "pathDemo",
         _dissolve: [[0, 0], [1, 0.3]]
     }
