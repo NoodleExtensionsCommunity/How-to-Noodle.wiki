@@ -90,7 +90,7 @@ function Duplicate(Start, End) {
           // Put customData in here, sample one above
           dupe._customData._animation = {}
           // Put animation in here
-          _notes.push(dupe);
+          notes.push(dupe);
       }
   })
 }
