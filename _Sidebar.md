@@ -3,6 +3,9 @@ Table of Contents
 - [[Introduction]]
 - [[Picking a template]]
 - [[First Time Setup]]
+
+StormPacer's script
+
 - [[Basics]]
 - [[Object Creation]]
 - [[Node Editor]]
@@ -10,3 +13,5 @@ Table of Contents
 - [[Functions]]
 - [[Environments]]
 - [[End]]
+
+Jevk's script
