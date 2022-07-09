@@ -16,5 +16,5 @@ Table of Contents
 
 > Jevk's script
 > 
-> - [Basics](jevk basics)
+> - [Basics[Jevk Basics]]
 > - [[Wall Creation]]
