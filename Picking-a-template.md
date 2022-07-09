@@ -25,7 +25,7 @@ Here are a few examples of the script side by side, both do the exact same thing
 StormPacer's script
 ```js
 GiveNotesTrack("foo", 4, 6);
-_customEvents.push({
+customEvents.push({
     _time: 4,
     _type: "AnimateTrack",
     _data: {
@@ -56,7 +56,7 @@ Both of the scripts above make all blocks between beats 4 and 6 double the size 
 StormPacer's script
 ```js
 GiveNotesTrack("foo", 4, 20);
-_customEvents.push({
+customEvents.push({
     _time: 0,
     _type: "AssignPathAnimation",
     _data: {
@@ -84,7 +84,7 @@ Both of the scripts above make all notes between beats 4 and 20 spawn 5 blocks h
 
 StormPacer's script
 ```js
-_customEvents.push({
+customEvents.push({
     _time: 0,
     _type: "AssignPlayerToTrack",
     _data: {
@@ -104,7 +104,7 @@ Both of these assign the player to the track `"playerTrack"` on beat 0.
 
 StormPacer's script
 ```js
-_customEvents.push({
+customEvents.push({
     _time: 0,
     _type: "AssignTrackParent",
     _data: {
@@ -130,7 +130,7 @@ Below are some functions that again do the exact same thing but are just written
 StormPacer's script
 ```js
 function RandomizePath(Start, End) {
-    filterednotes = _notes.filter(n => n._time >= Start && n._time <= End);
+    filterednotes = notes.filter(n => n._time >= Start && n._time <= End);
     filterednotes.forEach(note => {
         if (!note._customData._animation) note._customData._animation = {};
         note._customData._noteJumpStartBeatOffset = 2;
@@ -192,7 +192,7 @@ function DuplicateNotes(Start, End) {
         dupe._customData._interactable = false;
         dupe._customData._disableSpawnEffect = true;
 
-        _notes.push(dupe);
+        notes.push(dupe);
     });
 }
 
@@ -225,7 +225,7 @@ Both scripts duplicate all notes between beats 50 and 727 once and makes the dup
 
 StormPacer's script
 ```js
-_notes.push({
+notes.push({
     _time: 69,
     _type: 0,
     _lineIndex: 0,
@@ -271,3 +271,74 @@ new Note(69, 0, 0, 0, 8, {
 ```
 
 Both scripts spawn a red uninteractive note that stays still in the middle of the grid. It also dissolves in and out. StormPacer's script uses a `_notes.push()` function, while Jevk's script uses a constructor to do the same thing. StormPacer's `_dissolve` animation is done separately on both dissolve types, Jevk's script uses a `PointDefinition` to just call the animation using `"disInOut"` on both `_dissolve` and `_dissolveArrow`.
+
+### Walls
+
+StormPacer's script
+```js
+for (let i = 69, j = 1; i <= 100; i += 1/8, j *= -1) {
+    const rotAmount = Random(0, 360);
+    walls.push({
+        _time: i,
+        _type: 1,
+        _width: 1,
+        _lineIndex: 0,
+        _duration: 8,
+        _customData: {
+            _fake: true,
+            _interactable: false,
+            _rotation: [0, 0, random(-180, 180)],
+            _scale: [0.1, 0.1, 0.1],
+            _color: [1, 1, 1, 5],
+            _animation: {
+                _dissolve: [[0, 0], [1, 0.125, "easeOutCubic"], [1, 0.875], [0, 1, "easeInCubic"]],
+                _dissolveArrow: [[0, 0], [1, 0.125, "easeOutCubic"], [1, 0.875], [0, 1, "easeInCubic"]],
+                _rotation: [
+                    [0, 0, rotAmount * j, 0],
+                    [0, 0, rotAmount * j * 0.75, 0.25],
+                    [0, 0, rotAmount * j / 2, 0.5],
+                    [0, 0, rotAmount * j / 4, 0.75],
+                    [0, 0, 0, 1],
+                ],
+                _definitePosition: [0, Random(75, 100) / 10, Random(0, 20)]
+            }
+        }
+    });
+}
+```
+
+Jevk's script
+```js
+new PointDefinition("disInOut", [
+    [0, 0],
+    [1, 0.125, "easeOutCubic"],
+    [1, 0.875],
+    [0, 1, "easeInCubic"]
+]);
+for (let i = 69, j = 1; i <= 100; i += 1/8, j *= -1) {
+    const rotAmount = random(0, 360);
+    new Wall(i, 8, {
+        _fake: true,
+        _interactable: false,
+        _rotation: [0, 0, random(-180, 180)],
+        _scale: [0.1, 0.1, 0.1],
+        _color: [1, 1, 1, 5],
+        _animation: {
+            _dissolve: "disInOut",
+            _dissolveArrow: "disInOut",
+            _rotation: [
+                [0, 0, rotAmount * j, 0],
+                [0, 0, rotAmount * j * 0.75, 0.25],
+                [0, 0, rotAmount * j / 2, 0.5],
+                [0, 0, rotAmount * j / 4, 0.75],
+                [0, 0, 0, 1],
+            ],
+            _definitePosition: [0, random(75, 100) / 10, random(0, 20)]
+        }
+    });
+}
+```
+
+Both of the scripts generate a tunnel tupe of effect out of small white walls that dissolve in and out. The particles that the tunnel is made out of spin at a random velocity around the Z axis both clockwise and counter-clockwise. A similar effect can be found in [conflict](https://youtu.be/NicNQA67NqE?t=54) by [Jevk](https://beatsaver.com/profile/4284636).
+
+StormPacer's script doesn't support `_pointDefinitions`, so the animations have to be written out separately to all use cases of said animation. This makes reusing animations much harder and more unoptimized.
