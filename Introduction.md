@@ -18,7 +18,7 @@ Here is how you set up for your first noodle map:
 
 2. Set up NodeJS, a tutorial for setting it up in VS Code can be found [here](https://code.visualstudio.com/docs/nodejs/nodejs-tutorial).
 
-3. Download my template which can be found in [releases](https://github.com/StormPacer/How-to-Noodle/releases).
+3. Pick a template that you're comfortable with.
 
 4. Put the template in your map folder. In visual studio code on the top left press "file" --> "open folder" and navigate to your map's folder.
 
