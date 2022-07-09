@@ -18,3 +18,4 @@ Table of Contents
 > 
 > - [Basics](https://github.com/StormPacer/How-to-Noodle/wiki/Jevk-Basics)
 > - [[Wall Creation]]
+> - [[Note Creation]]
