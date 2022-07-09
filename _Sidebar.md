@@ -16,5 +16,5 @@ Table of Contents
 
 > Jevk's script
 > 
-> - [Basics[Jevk Basics]]
+> - [Basics](https://github.com/StormPacer/How-to-Noodle/wiki/Jevk-Basics)
 > - [[Wall Creation]]
