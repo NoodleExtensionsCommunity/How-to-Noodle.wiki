@@ -18,7 +18,7 @@ Here is how you set up for your first noodle map:
 
 2. Set up NodeJS, a tutorial for setting it up in VS Code can be found [here](https://code.visualstudio.com/docs/nodejs/nodejs-tutorial).
 
-3. Pick a template that you're comfortable with.
+3. Pick a template that you're comfortable with [here](https://github.com/StormPacer/How-to-Noodle/wiki/Picking-a-template)
 
 4. Put the template in your map folder. In visual studio code on the top left press "file" --> "open folder" and navigate to your map's folder.
 
@@ -27,7 +27,9 @@ Here is how you set up for your first noodle map:
 # Script
 The script is **NOT** type safe, if you want to learn more about type safety, you can read about that on [this](https://medium.com/@thiago_silva/what-is-type-safety-ceb8f14ee6c3) link.
 
-The script is a forked project from Reaxt's script. I basically made it more user friendly with comments describing what everything does and added some functions you might find useful. 
+The StormPacer's script is a forked project from Reaxt's script. I basically made it more user friendly with comments describing what everything does and added some functions you might find useful.
+
+The Jevk's script is a forked template from Mawntee's script. Jevk made it a bit cleaner and removed useless functions. It doesn't have any additional functions other than `filterNotes()`, `filterDoubles()`, `filterWalls()`, `noteTrack()`, `noteTrackRB()`, `HSVtoRGB()` and `random()`.
 
 # Contributing
 If you want to contribute to the tutorial, you can message me on Discord ([StormPacer#2871](https://discordapp.com/users/482507481663275009)) or open up a pull request with your contributed files.
