@@ -342,3 +342,19 @@ for (let i = 69, j = 1; i <= 100; i += 1/8, j *= -1) {
 Both of the scripts generate a tunnel tupe of effect out of small white walls that dissolve in and out. The particles that the tunnel is made out of spin at a random velocity around the Z axis both clockwise and counter-clockwise. A similar effect can be found in [conflict](https://youtu.be/NicNQA67NqE?t=54) by [Jevk](https://beatsaver.com/profile/4284636).
 
 StormPacer's script doesn't support `_pointDefinitions`, so the animations have to be written out separately to all use cases of said animation. This makes reusing animations much harder and more unoptimized.
+
+# Overview
+
+### Jevk's script
+
+Generally a cleaner and more compact option, requires a bit more understanding but should be easy to learn.
+
+### StormPacer's script
+
+Generally longer lines of code but everything is fairly similar in it. Doesn't require as much understanding as Jevk's script.
+
+# Conclusion
+
+Use StormPacer's script if you are creating a short project with not that many effects and don't have logic understanding.
+
+Use Jevk's script if you have experience with programming/logic understanding **OR** if you are making more advanced scripts.
