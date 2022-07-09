@@ -24,7 +24,7 @@ The function is called `rotate` and that's also how we'll call it in our script.
 
 The `Start` and `End` value will be used to affect all the notes in that defined range.
 
-`filterednotes.forEach(note => {` is the part where we tell the script that we want to affect every note that is between Start and End.
+`filterednotes.forEach(note => {` is the part where we tell the script that we want to affect every note that is between Start and End. 
 
 In the parts after that you can see we are just adding `_customData` to our notes.
 #
@@ -76,6 +76,27 @@ function Insert(Start, End) {
 
 This would be no fun if I told you what it does, so why not check it out for yourself. The only thing I want to point out is `_noteJumpStartBeatOffset`.
 This will spawn the note ahead of time so it stays on screen for longer.
+
+# Variables
+
+As seen, the lines on the previous function are quite long. However, these can be shortened using **variables**. Variables are essentially a way to call certain data in a shorter form. For example, if we would have `note._customData._animation._dissolveArrow = [0]`, we can shorten that to just `anim._dissolveArrow = [0]`. This is very useful because it saves a lot of time. The function seen above using variables would look like this:
+
+```js
+function Insert(Start, End) {
+  filterednotes = notes.filter(n => n._time >= Start && n._time < End);
+  filterednotes.forEach(note => {
+    let data = note._customData;
+    if (!data._animation) data._animation = {};
+    let anim = data._animation;
+    data._noteJumpStartBeatOffset = 2;
+    anim._position = [[Random(-50, 50), Random(10, 40), Random(-20, 20), 0], [0, 0, 0, 0.3, "easeInOutExpo"]];
+    anim._localRotation = [[Random(0, 180), Random(0, 180), Random(0, 180), 0], [0, 0, 0, 0.3, "easeInOutExpo"]];
+    anim._dissolve = [[0, 0], [1, 0.1]];
+    anim._dissolveArrow = [[0, 0], [1, 0.1]];
+  })
+}
+```
+
 # Note duplication
 
 Did you ever see those cool effects with multiple arrows around the note combining into one? Well with this function that's possible!
