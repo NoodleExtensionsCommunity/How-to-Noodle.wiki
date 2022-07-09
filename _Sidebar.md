@@ -4,16 +4,16 @@ Table of Contents
 - [[Picking a template]]
 - [[First Time Setup]]
 
-StormPacer's script
+> StormPacer's script
+> 
+> - [[Basics]]
+> - [[Object Creation]]
+> - [[Node Editor]]
+> - [[Animation]]
+> - [[Functions]]
+> - [[Environments]]
+> - [[End]]
 
-- [[Basics]]
-- [[Object Creation]]
-- [[Node Editor]]
-- [[Animation]]
-- [[Functions]]
-- [[Environments]]
-- [[End]]
-
-***
-
-Jevk's script
+> Jevk's script
+> 
+> - [Basics]()
