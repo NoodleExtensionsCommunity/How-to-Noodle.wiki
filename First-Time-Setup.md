@@ -7,6 +7,8 @@ You will need two difficulty files, one for the original map and one for the noo
 
 When you have both of the difficulties set up, there are two sections in the script called `INPUT` and `OUTPUT`. In INPUT, write the original difficulty file name into the apostrophes, eg. `ExpertStandard.dat`. And in OUTPUT write the difficulty file name for the noodle difficulty, eg. `ExpertPlusStandard.dat`.
 
+### Terminal method
+
 1. Open the terminal (top left "Terminal" --> "New Terminal")
 
 2. Make sure it's set to the map's location.
@@ -16,6 +18,14 @@ When you have both of the difficulties set up, there are two sections in the scr
 If it isn't, write the following in the terminal: `cd "D:\Steam\steamapps\common\Beat Saber\Beat Saber_Data\CustomWIPLevels\Map folder name"` (ADJUST ACCORDINGLY!)
 
 3. Write `node [script name].js` to run it.
+
+### F5 Method
+
+1. Press F5 on your keyboard.
+
+2. Choose Node.js (you have to do this only once).
+
+Note: There is a possibility that this method does **NOT** work. However, you should use it if possible. If this method does not work, refer to the Terminal method.
 
 ## From anywhere on your pc
 
