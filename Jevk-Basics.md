@@ -107,7 +107,7 @@ What is happening in here is that every note that has the `"foo"` track and is a
 
 ### You can now continue this guide with one of three topics
 
-You can check out [object creation](https://github.com/StormPacer/How-to-Noodle/wiki/Object-Creation) where you will learn how to make art maps using a script.
+You can check out [wall mapping](https://github.com/StormPacer/How-to-Noodle/wiki/Wall-Creation) where you will learn how to make art maps using a script.
 
 You can choose [functions](https://github.com/StormPacer/How-to-Noodle/wiki/Functions) too if you want to learn how to make a code block that can later be called again with a single line of code but with custom values.
 
