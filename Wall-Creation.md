@@ -136,3 +136,7 @@ console.log(x);
 output: -5
 ```
 In the script above, we are setting the value of `x` to be initially 5. Then we  multiply it by -1, which obviously just makes it a negative number. Therefore, the output will be -5 in this.
+
+***
+
+Next: [[Note Creation]]
