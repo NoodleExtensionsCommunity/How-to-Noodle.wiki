@@ -103,7 +103,18 @@ I pretty much explained the gist of what this is, I'll just explain the effect.
 #
 What is happening in here is that every note that has the `"foo"` track and is after the 15th beat, will start dissolved and undissolve until it's a bit before the player. We can tell that because time 0 is when the note spawns (the note will be fully invisible EXCEPT THE ARROW!) and it's fully visible by time 0.25, which is a bit before the player.
 
-#
+# AssignTrackParent
+
+Parenting can be used to control multiple tracks with only one track. Parents can also be used to warp objects in a way where you normally couldn't.
+
+```js
+new AssignTrackParent(0, [track1, track2, track3], "parent");
+```
+
+The parameters in the parenthesis are (time, children, parent).
+
+***
+
 
 ### You can now continue this guide with one of three topics
 
