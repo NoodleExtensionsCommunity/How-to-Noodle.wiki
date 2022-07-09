@@ -292,14 +292,7 @@ for (let i = 69, j = 1; i <= 100; i += 1/8, j *= -1) {
             _color: [1, 1, 1, 5],
             _animation: {
                 _dissolve: [[0, 0], [1, 0.125, "easeOutCubic"], [1, 0.875], [0, 1, "easeInCubic"]],
-                _dissolveArrow: [[0, 0], [1, 0.125, "easeOutCubic"], [1, 0.875], [0, 1, "easeInCubic"]],
-                _rotation: [
-                    [0, 0, rotAmount * j, 0],
-                    [0, 0, rotAmount * j * 0.75, 0.25],
-                    [0, 0, rotAmount * j / 2, 0.5],
-                    [0, 0, rotAmount * j / 4, 0.75],
-                    [0, 0, 0, 1],
-                ],
+                _rotation: [[0, 0, rotAmount * j, 0], [0, 0, rotAmount * j * 0.75, 0.25], [0, 0, rotAmount * j / 2, 0.5], [0, 0, rotAmount * j / 4, 0.75], [0, 0, 0, 1]],
                 _definitePosition: [0, Random(75, 100) / 10, Random(0, 20)]
             }
         }
@@ -325,7 +318,6 @@ for (let i = 69, j = 1; i <= 100; i += 1/8, j *= -1) {
         _color: [1, 1, 1, 5],
         _animation: {
             _dissolve: "disInOut",
-            _dissolveArrow: "disInOut",
             _rotation: [
                 [0, 0, rotAmount * j, 0],
                 [0, 0, rotAmount * j * 0.75, 0.25],
