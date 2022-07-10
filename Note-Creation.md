@@ -28,3 +28,7 @@ The structure of this is the following
 > * `_lineLayer` (if decorative, set to 0)
 > * `_type` (0 = red, 1 = blue, 3 = bomb)
 > * `_cutDirection`
+
+***
+
+Next: [[Function]]
