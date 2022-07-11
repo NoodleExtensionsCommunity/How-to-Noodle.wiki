@@ -116,7 +116,7 @@ customEvents.push({
 
 Jevk's script
 ```js
-new AssignTrackParent(0, ["leftTrack", "centerTrack", "rightTrack"], "parent);
+new AssignTrackParent(0, ["leftTrack", "centerTrack", "rightTrack"], "parent");
 ```
 
 Both scripts assign tracks `"leftTrack"`, `"centerTrack"` and `"rightTrack"` to a parent track called `"parent"`.
